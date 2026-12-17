@@ -83,7 +83,7 @@ person = {
     "jobTitle": "Postdoctoral Researcher", "affiliation": {"@type": "Organization", "name": "KAIST"},
     "alumniOf": {"@type": "CollegeOrUniversity", "name": "KAIST"},
     "email": "bsmn0223@gmail.com",
-    "knowsAbout": ["Efficient machine learning", "Adaptive computation", "Efficient architectures", "Efficient post-training", "Agentic systems"],
+    "knowsAbout": ["Efficient machine learning", "Adaptive computation", "Efficient architectures", "Reinforcement Learning", "Agentic systems"],
     "sameAs": ["https://scholar.google.com/citations?user=T5rHY14AAAAJ&hl=en", "https://github.com/raymin0223", "https://www.linkedin.com/in/raymin0223", "https://twitter.com/raymin0223"]
 }
 template = (ROOT / "src/index.html").read_text()
