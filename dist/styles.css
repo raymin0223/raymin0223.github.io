@@ -216,6 +216,7 @@ body{font-size:17px;line-height:1.7}
 .figure-open-label .icon{width:13px;height:13px}
 .figure-trigger:hover .figure-open-label,.figure-trigger:focus-visible .figure-open-label{opacity:1}
 .selected-section .paper-row{grid-template-columns:minmax(0,1fr) 320px;gap:30px;align-items:center;padding-block:30px}
+.selected-section .paper-body:only-child{grid-column:1/-1}
 .selected-section .paper-thumb{display:flex;width:100%;height:auto;aspect-ratio:16/9;min-height:0;max-height:none;padding:0;background:#fff;align-self:center}
 .selected-section .paper-thumb img{position:absolute;inset:8px;width:calc(100% - 16px);height:calc(100% - 16px);max-height:none;object-fit:contain}
 .figure-dialog{width:min(1500px,calc(100% - 32px));max-height:94vh;padding:22px}

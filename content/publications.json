@@ -1,9 +1,9 @@
 [
   {
-    "id": "p2",
-    "year": 2026,
-    "venue": "Preprint",
-    "fullVenue": "arXiv preprint",
+    "id": "c27",
+    "year": 2027,
+    "venue": "ICLR",
+    "fullVenue": "International Conference on Learning Representations",
     "title": "Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation",
     "authors": [
       "Youngrok Park*",
@@ -22,14 +22,65 @@
     ],
     "url": "https://arxiv.org/abs/2609.08798",
     "code": "https://github.com/raymin0223/on_policy_reverse_distillation",
-    "project": "",
+    "project": "https://www.raymin0223.com/on-policy-reverse-distillation/",
     "selected": true,
     "image": "oprd-figure-1.png",
     "oral": false,
-    "kind": "preprint",
+    "kind": "conference",
     "imageAlt": "OPRD Figure 1: successive model transfer and multi-domain consolidation, with learning curves comparing OPRD against reinforcement learning and distillation baselines.",
     "imageWidth": 2320,
     "imageHeight": 1020
+  },
+  {
+    "id": "c26",
+    "year": 2027,
+    "venue": "ICLR",
+    "fullVenue": "International Conference on Learning Representations",
+    "title": "R-DiT: Recursive Diffusion Transformer",
+    "authors": [
+      "Hojung Jung",
+      "Youngrok Park",
+      "Sihyun Yu",
+      "Jaehyeong Jo",
+      "Sangwon Jang",
+      "Juhyeong Kim",
+      "Sangmin Bae†",
+      "Se-Young Yun†"
+    ],
+    "topics": [
+      "compute",
+      "architectures"
+    ],
+    "url": "https://openreview.net/pdf?id=mffDk4xhj4",
+    "code": "",
+    "project": "",
+    "selected": true,
+    "image": "",
+    "oral": false,
+    "kind": "conference"
+  },
+  {
+    "id": "c25",
+    "year": 2027,
+    "venue": "ICLR",
+    "fullVenue": "International Conference on Learning Representations",
+    "title": "Learning Coordinated Representations for Flow-Based Multi-Agent Imitation Learning",
+    "authors": [
+      "Yunseon Choi",
+      "Sangmin Bae",
+      "Tabitha Kim",
+      "Chi-Guhn Lee"
+    ],
+    "topics": [
+      "agents"
+    ],
+    "url": "https://openreview.net/pdf?id=pRdkOOxIj1",
+    "code": "",
+    "project": "",
+    "selected": false,
+    "image": "",
+    "oral": false,
+    "kind": "conference"
   },
   {
     "id": "c24",

@@ -1,12 +1,27 @@
 {
-  "p2": {
-    "bibtex": "@misc{park2026elicitingweaktostronggeneralizationonpolicy,\n      title={Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation}, \n      author={Youngrok Park and Sangmin Bae and Hojung Jung and Jongwoo Ko and Yunseon Choi and Young Jin Kim and Pashmina Cameron and Aaron Courville and Se-Young Yun},\n      year={2026},\n      eprint={2609.08798},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2609.08798}, \n}",
-    "sourceUrl": "https://arxiv.org/bibtex/2609.08798",
-    "sourceLabel": "arXiv",
-    "sourceType": "preprint",
-    "method": "official_export",
-    "verifiedAt": "2026-10-18",
-    "displayNote": "This citation refers to the arXiv version."
+  "c27": {
+    "bibtex": "@inproceedings{park2027eliciting,\n  title={Eliciting Weak-to-Strong Generalization with On-Policy Reverse Distillation},\n  author={Youngrok Park and Sangmin Bae and Hojung Jung and Jongwoo Ko and Yunseon Choi and Young Jin Kim and Pashmina Cameron and Aaron Courville and Se-Young Yun},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://openreview.net/forum?id=rcTBR9J06T}\n}",
+    "sourceUrl": "https://openreview.net/forum?id=rcTBR9J06T",
+    "sourceLabel": "OpenReview",
+    "sourceType": "conference",
+    "method": "manual",
+    "displayNote": "BibTeX prepared from the accepted submission."
+  },
+  "c26": {
+    "bibtex": "@inproceedings{jung2027rdit,\n  title={{R-DiT}: Recursive Diffusion Transformer},\n  author={Hojung Jung and Youngrok Park and Sihyun Yu and Jaehyeong Jo and Sangwon Jang and Juhyeong Kim and Sangmin Bae and Se-Young Yun},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://openreview.net/forum?id=mffDk4xhj4}\n}",
+    "sourceUrl": "https://openreview.net/forum?id=mffDk4xhj4",
+    "sourceLabel": "OpenReview",
+    "sourceType": "conference",
+    "method": "manual",
+    "displayNote": "BibTeX prepared from the accepted submission."
+  },
+  "c25": {
+    "bibtex": "@inproceedings{choi2027learning,\n  title={Learning Coordinated Representations for Flow-Based Multi-Agent Imitation Learning},\n  author={Yunseon Choi and Sangmin Bae and Tabitha Kim and Chi-Guhn Lee},\n  booktitle={International Conference on Learning Representations},\n  year={2027},\n  url={https://openreview.net/forum?id=pRdkOOxIj1}\n}",
+    "sourceUrl": "https://openreview.net/forum?id=pRdkOOxIj1",
+    "sourceLabel": "OpenReview",
+    "sourceType": "conference",
+    "method": "manual",
+    "displayNote": "BibTeX prepared from the accepted submission."
   },
   "c24": {
     "bibtex": "@misc{oh2026bastionbudgetawarespeculativedecoding,\n      title={Bastion: Budget-Aware Speculative Decoding with Tree-structured Block Diffusion Drafting}, \n      author={Soowon Oh and Nam Cao and Yujin Kim and Hojung Jung and Huzama Ahmad and Sangmin Bae and Se-Young Yun},\n      year={2026},\n      eprint={2605.29727},\n      archivePrefix={arXiv},\n      primaryClass={cs.LG},\n      url={https://arxiv.org/abs/2605.29727}, \n}",

@@ -14,7 +14,7 @@ papers = json.loads((ROOT / "content/publications.json").read_text())
 citations = json.loads((ROOT / "content/citations.json").read_text())
 assert len(papers) == len({p["id"] for p in papers})
 assert set(citations) == {p["id"] for p in papers}
-assert sum(p["selected"] for p in papers) == 7
+assert sum(p["selected"] for p in papers) == 8
 assert all("Sangmin Bae" in " ".join(p["authors"]) for p in papers)
 assert all("other" not in p["topics"] or p["topics"] == ["other"] for p in papers)
 for p in papers:
@@ -87,11 +87,14 @@ person = {
     "sameAs": ["https://scholar.google.com/citations?user=T5rHY14AAAAJ&hl=en", "https://github.com/raymin0223", "https://www.linkedin.com/in/raymin0223", "https://twitter.com/raymin0223"]
 }
 template = (ROOT / "src/index.html").read_text()
+template = template.replace("__PAPER_COUNT__", str(len(papers)))
+years = sorted({p["year"] for p in papers}, reverse=True)
+template = template.replace("__YEAR_OPTIONS__", "".join(f"<option>{year}</option>" for year in years))
 # Changed assets get a new URL so browsers fetch the latest CSS and JavaScript.
 for name, placeholder in [("styles.css", "__STYLES_VERSION__"), ("app.js", "__APP_VERSION__")]:
     version = hashlib.sha256((ROOT / "src" / name).read_bytes()).hexdigest()[:12]
     template = template.replace(placeholder, version)
-for paper_id, placeholder in [("p2", "__OPRD_FIGURE__"), ("j2", "__HYBRID_FIGURE__"), ("c17", "__MOR_FIGURE__")]:
+for paper_id, placeholder in [("c27", "__OPRD_FIGURE__"), ("j2", "__HYBRID_FIGURE__"), ("c17", "__MOR_FIGURE__")]:
     paper = next(p for p in papers if p["id"] == paper_id)
     template = template.replace(placeholder, figure_html(paper, "highlight-art figure-art"))
 output = template.replace("__SELECTED_PUBLICATIONS__", publication_groups(selected=True)).replace("__PUBLICATIONS__", publication_groups()).replace("__PUBLICATION_DATA__", json.dumps(papers, ensure_ascii=False).replace("</", "<\\/")).replace("__PERSON_SCHEMA__", json.dumps(person, ensure_ascii=False))

@@ -16,7 +16,7 @@
   var figureDialog = document.getElementById('figure-dialog');
   var toastTimer;
   function normalize(value) { return String(value).toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,' ').replace(/\s+/g,' ').trim(); }
-  var searchText = new Map(papers.map(function (p) { return [p.id, normalize([p.title,p.authors.join(' '),p.venue,p.year,p.id,p.id === 'c6' ? 'FREE fast robust early exit' : '',p.id === 'c17' ? 'MoR' : '',p.id === 'p2' ? 'OPRD' : '',p.id === 'c15' ? 'RRT' : ''].concat(p.topics.map(function(t){return topicNames[t];})).join(' '))]; }));
+  var searchText = new Map(papers.map(function (p) { return [p.id, normalize([p.title,p.authors.join(' '),p.venue,p.year,p.id,p.id === 'c6' ? 'FREE fast robust early exit' : '',p.id === 'c17' ? 'MoR' : '',p.id === 'c27' ? 'OPRD' : '',p.id === 'c15' ? 'RRT' : ''].concat(p.topics.map(function(t){return topicNames[t];})).join(' '))]; }));
   function matchesPaper(p, terms) {
     return (state.topic === 'all' || p.topics.includes(state.topic)) &&
       (state.kind === 'all' || p.kind === state.kind) &&
@@ -50,6 +50,7 @@
   allButton.addEventListener('click',clearFilters);
   document.querySelectorAll('[data-topic-link]').forEach(function (link) { link.addEventListener('click',function () { clearFilters();state.topic=link.dataset.topicLink;render(); }); });
   function revealPaper(id) {
+    if (id === 'p2') id = 'c27'; // Keep links to the OPRD preprint working.
     if (!paperMap.has(id)) return;
     clearFilters();
     var row = document.getElementById('pub-' + id);
