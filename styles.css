@@ -187,9 +187,10 @@ body{font-size:17px;line-height:1.7}
 .project p{font-size:15px}
 .subtle-details summary,.details-body{font-size:15px}
 .small-heading{font-size:16px}
-.venue-list span{font-size:14px;white-space:nowrap}
-.teaching-list li{font-size:15px}
-.teaching-list span{font-size:15px}
+.venue-list span{white-space:nowrap}
+.venue-list span,.teaching-list span{color:var(--muted);font-size:15px}
+.teaching-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;font-size:15px}
+.teaching-list span{margin-top:0}
 .award{grid-template-columns:88px minmax(0,1fr)}
 .award h3,.patent-entry h3{font-size:17px}
 .award p:not(.cv-date){font-size:15px}
