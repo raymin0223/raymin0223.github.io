@@ -2,7 +2,7 @@
 (function () {
   var papers = JSON.parse(document.getElementById('publication-data').textContent);
   var paperMap = new Map(papers.map(function (p) { return [p.id, p]; }));
-  var topicNames = {compute:'adaptive computation early exit early exiting recursive recursion speculative decoding inference',posttraining:'efficient post-training distillation reinforcement learning rl',architectures:'efficient architecture architectures model hybrid linear attention transformer ssm',agents:'efficient agents agentic systems tool memory routing orchestration',learning:'data training efficiency data selection contrastive self-supervised active learning',other:'other research'};
+  var topicNames = {compute:'adaptive computation early exit early exiting looped transformers recursive recursion speculative decoding inference',posttraining:'efficient post-training distillation reinforcement learning rl',architectures:'efficient architecture architectures model hybrid linear attention transformer ssm',agents:'efficient agents agentic systems tool memory routing orchestration',learning:'data training efficiency data selection contrastive self-supervised active learning',other:'other research'};
   var state = {query:'', topic:'all', kind:'all', year:'all'};
   var search = document.getElementById('publication-search');
   var topic = document.getElementById('topic-filter');

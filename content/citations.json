@@ -77,14 +77,13 @@
     "displayNote": "This citation refers to the arXiv version."
   },
   "c20": {
-    "bibtex": null,
-    "sourceUrl": "https://disl-lab.github.io/publications/",
-    "sourceLabel": "Author lab publication list",
-    "sourceType": "unverified_citation",
-    "method": "unavailable",
-    "note": "TAC-CoT title, four authors and EMNLP 2026 main acceptance confirmed on author lab page and https://sites.google.com/view/juseondo/ . No independently accessible ACL Anthology, arXiv or official proceedings citation record/export located; do not generate a citation pretending to be an official export.",
-    "verifiedAt": "2026-10-18",
-    "displayNote": "Official bibliographic record not yet verified."
+    "bibtex": "@inproceedings{do-etal-2026-tac,\n    title = \"{TAC}-{C}o{T}: Tool-Empowered Implicit Chain-of-Thought via Interleaving Explicit Tokens\",\n    author = \"Do, Juseon  and\n      Bae, Sangmin  and\n      Jung, Jeesu  and\n      Song, Hwanjun\",\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Junyi Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.emnlp-main.1436/\",\n    doi = \"10.18653/2026.emnlp-main.1436\",\n    pages = \"32803--32822\",\n    ISBN = \"979-8-89176-459-0\"\n}",
+    "sourceUrl": "https://aclanthology.org/2026.emnlp-main.1436.bib",
+    "sourceLabel": "ACL Anthology",
+    "sourceType": "proceedings",
+    "method": "official_export",
+    "verifiedAt": "2026-12-18",
+    "displayNote": ""
   },
   "j2": {
     "bibtex": "@article{\nbae2026transformerssm,\ntitle={Transformer{\\textendash}{SSM} Hybrid Language Models: Systematic Analysis and Design Insights},\nauthor={Sangmin Bae and Bilge Acun and Chien-Yu Lin and Haroun Habeeb and Seungyeon Kim and Liang Luo and Junjie Wang and Carole-Jean Wu},\njournal={Transactions on Machine Learning Research},\nissn={2835-8856},\nyear={2026},\nurl={https://openreview.net/forum?id=x7qyXl8ecT},\nnote={}\n}",
